@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Opcional: Para garantir que o fundo seja sempre escuro e a fonte suave */
+body {
+  background: #020617; /* Slate 950 */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
